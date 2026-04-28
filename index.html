@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compte Rendu - TP3 Python</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .page {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 {
+            color: #2c3e50;
+            margin: 5px 0;
+        }
+        .header h3 {
+            color: #7f8c8d;
+            margin: 5px 0;
+            font-weight: normal;
+        }
+        .student-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            font-weight: bold;
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            color: #2c3e50;
+        }
+        h2 {
+            color: #2980b9;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 5px;
+            margin-top: 40px;
+        }
+        h3 {
+            color: #34495e;
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+        pre.code-block {
+            background-color: #2b2b2b;
+            color: #a9b7c6;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            white-space: pre-wrap; 
+            word-wrap: break-word;
+            border-left: 4px solid #3498db;
+        }
+        pre.execution-block {
+            background-color: #0c0c0c;
+            color: #00ff00;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            white-space: pre-wrap; 
+            word-wrap: break-word;
+            border-left: 4px solid #2ecc71;
+        }
+        /* Syntax highlighting */
+        .kw { color: #cc7832; font-weight: bold; }
+        .str { color: #6a8759; }
+        .func { color: #ffc66d; }
+        .cmt { color: #808080; font-style: italic; }
+        .num { color: #6897bb; }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="header">
+            <h1>Compte Rendu des Travaux Pratiques</h1>
+            <h2>Programmation Python</h2>
+            <h3>TP3 : Les listes et les dictionnaires</h3>
+        </div>
+
+        <div class="student-info">
+            <div>Nom et Prénom : Gaidi Youssef</div>
+            <div>Classe : 1 SI G2</div>
+        </div>
+
+        <!-- Exercice 1 -->
+        <div class="exercise">
+            <h2>Exercice 1</h2>
+            <p>Prédiction des affichages attendus pour chaque bloc de code :</p>
+            
+            <h3>Bloc 1 (Manipulation des listes) :</h3>
+<pre class="execution-block">
+7
+['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche']
+['mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche']
+True
+</pre>
+
+            <h3>Bloc 2 (Somme des éléments) :</h3>
+<pre class="execution-block">
+69.86
+</pre>
+
+            <h3>Bloc 3 (Multiples de 3) :</h3>
+<pre class="execution-block">
+[0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36, 39, 42, 45, 48]
+</pre>
+
+            <h3>Bloc 4 (Manipulation des dictionnaires) :</h3>
+<pre class="execution-block">
+{'user': 'ahmed', 'pass': '1234', 15: 200}
+user mounir
+La clé pass n'existe pas dans le dictionnaire
+user = mounir
+15 = 200
+</pre>
+        </div>
+
+        <!-- Exercice 2 -->
+        <div class="exercise">
+            <h2>Exercice 2</h2>
+            
+            <h3>Code Python :</h3>
+<pre class="code-block">
+matrice = [[<span class="num">25</span>, <span class="num">8</span>, -<span class="num">13</span>], [<span class="num">9</span>, <span class="num">10</span>], [<span class="num">100</span>, <span class="num">200</span>, <span class="num">300</span>, <span class="num">250</span>]]
+somme = <span class="num">0</span>
+
+<span class="kw">for</span> ligne <span class="kw">in</span> matrice:
+    <span class="kw">for</span> element <span class="kw">in</span> ligne:
+        somme += element
+
+<span class="func">print</span>(<span class="str">f'La somme des éléments de la matrice est : {somme}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+La somme des éléments de la matrice est : 889
+</pre>
+        </div>
+
+        <!-- Exercice 3 -->
+        <div class="exercise">
+            <h2>Exercice 3</h2>
+            
+            <h3>Code Python :</h3>
+<pre class="code-block">
+longueur = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Donner la longueur de la liste : '</span>))
+liste = []
+
+<span class="kw">for</span> i <span class="kw">in</span> <span class="func">range</span>(longueur):
+    valeur = <span class="func">int</span>(<span class="func">input</span>(<span class="str">f'Donner l\'élément {i + 1} : '</span>))
+    liste.<span class="func">append</span>(valeur)
+
+<span class="kw">if</span> longueur &gt; <span class="num">0</span>:
+    max_val = liste[<span class="num">0</span>]
+    <span class="kw">for</span> element <span class="kw">in</span> liste:
+        <span class="kw">if</span> element &gt; max_val:
+            max_val = element
+
+    <span class="func">print</span>(<span class="str">f'La liste saisie est : {liste}'</span>)
+    <span class="func">print</span>(<span class="str">f'L\'élément le plus grand est : {max_val}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner la longueur de la liste : 4
+Donner l'élément 1 : 12
+Donner l'élément 2 : 45
+Donner l'élément 3 : -8
+Donner l'élément 4 : 20
+La liste saisie est : [12, 45, -8, 20]
+L'élément le plus grand est : 45
+</pre>
+        </div>
+
+        <!-- Exercice 4 -->
+        <div class="exercise">
+            <h2>Exercice 4</h2>
+            
+            <h3>Code Python :</h3>
+<pre class="code-block">
+bulletin = {}
+somme_notes = <span class="num">0.0</span>
+meilleure_note = -<span class="num">1.0</span>
+meilleure_matiere = <span class="str">""</span>
+
+<span class="kw">for</span> i <span class="kw">in</span> <span class="func">range</span>(<span class="num">5</span>):
+    matiere = <span class="func">input</span>(<span class="str">f'Donner le nom de la matière {i + 1} : '</span>)
+    
+    <span class="kw">while</span> matiere <span class="kw">in</span> bulletin:
+        <span class="func">print</span>(<span class="str">'Erreur : Cette matière existe déjà !'</span>)
+        matiere = <span class="func">input</span>(<span class="str">f'Donner le nom de la matière {i + 1} : '</span>)
+        
+    note = <span class="func">float</span>(<span class="func">input</span>(<span class="str">f'Donner la note de {matiere} : '</span>))
+    
+    bulletin[matiere] = note
+    somme_notes += note
+    
+    <span class="kw">if</span> note &gt; meilleure_note:
+        meilleure_note = note
+        meilleure_matiere = matiere
+
+moyenne = somme_notes / <span class="num">5</span>
+
+<span class="func">print</span>(<span class="str">f'La matière ayant la plus grande note est : {meilleure_matiere} ({meilleure_note})'</span>)
+<span class="func">print</span>(<span class="str">f'La moyenne générale est : {moyenne}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner le nom de la matière 1 : Python
+Donner la note de Python : 18.5
+Donner le nom de la matière 2 : Algo
+Donner la note de Algo : 15
+Donner le nom de la matière 3 : Python
+Erreur : Cette matière existe déjà !
+Donner le nom de la matière 3 : Linux
+Donner la note de Linux : 16.5
+Donner le nom de la matière 4 : Math
+Donner la note de Math : 14
+Donner le nom de la matière 5 : Anglais
+Donner la note de Anglais : 17
+La matière ayant la plus grande note est : Python (18.5)
+La moyenne générale est : 16.2
+</pre>
+        </div>
+
+        <!-- Exercice 5 -->
+        <div class="exercise">
+            <h2>Exercice 5</h2>
+            
+            <h3>Code Python :</h3>
+<pre class="code-block">
+n = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Combien de réels voulez-vous saisir ? '</span>))
+liste_initiale = []
+
+<span class="kw">for</span> i <span class="kw">in</span> <span class="func">range</span>(n):
+    val = <span class="func">float</span>(<span class="func">input</span>(<span class="str">f'Donner le réel {i + 1} : '</span>))
+    liste_initiale.<span class="func">append</span>(val)
+
+liste_inversee = []
+<span class="kw">for</span> i <span class="kw">in</span> <span class="func">range</span>(<span class="func">len</span>(liste_initiale) - <span class="num">1</span>, -<span class="num">1</span>, -<span class="num">1</span>):
+    liste_inversee.<span class="func">append</span>(liste_initiale[i])
+
+<span class="func">print</span>(<span class="str">f'La liste initiale : {liste_initiale}'</span>)
+<span class="func">print</span>(<span class="str">f'La liste inversée : {liste_inversee}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Combien de réels voulez-vous saisir ? 3
+Donner le réel 1 : 1.5
+Donner le réel 2 : 2.5
+Donner le réel 3 : -3.0
+La liste initiale : [1.5, 2.5, -3.0]
+La liste inversée : [-3.0, 2.5, 1.5]
+</pre>
+        </div>
+
+        <!-- Exercice 6 -->
+        <div class="exercise">
+            <h2>Exercice 6</h2>
+            
+            <h3>Code Python :</h3>
+<pre class="code-block">
+n = <span class="func">int</span>(<span class="func">input</span>(<span class="str">'Donner la longueur des listes L1 et L2 : '</span>))
+L1 = []
+L2 = []
+
+<span class="func">print</span>(<span class="str">'--- Saisie de L1 ---'</span>)
+<span class="kw">for</span> i <span class="kw">in</span> <span class="func">range</span>(n):
+    L1.<span class="func">append</span>(<span class="func">int</span>(<span class="func">input</span>(<span class="str">f'L1[{i}] = '</span>)))
+
+<span class="func">print</span>(<span class="str">'--- Saisie de L2 ---'</span>)
+<span class="kw">for</span> i <span class="kw">in</span> <span class="func">range</span>(n):
+    L2.<span class="func">append</span>(<span class="func">int</span>(<span class="func">input</span>(<span class="str">f'L2[{i}] = '</span>)))
+
+L3 = []
+<span class="kw">for</span> i <span class="kw">in</span> <span class="func">range</span>(n):
+    L3.<span class="func">append</span>(L1[i] * L2[i])
+
+<span class="func">print</span>(<span class="str">f'L1 = {L1}'</span>)
+<span class="func">print</span>(<span class="str">f'L2 = {L2}'</span>)
+<span class="func">print</span>(<span class="str">f'L3 = {L3}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner la longueur des listes L1 et L2 : 4
+--- Saisie de L1 ---
+L1[0] = 5
+L1[1] = 2
+L1[2] = 3
+L1[3] = -8
+--- Saisie de L2 ---
+L2[0] = 0
+L2[1] = 1
+L2[2] = 12
+L2[3] = 5
+L1 = [5, 2, 3, -8]
+L2 = [0, 1, 12, 5]
+L3 = [0, 2, 36, -40]
+</pre>
+        </div>
+
+        <!-- Exercice 7 -->
+        <div class="exercise">
+            <h2>Exercice 7</h2>
+            
+            <h3>Code Python :</h3>
+<pre class="code-block">
+liste_triee = []
+
+<span class="kw">for</span> i <span class="kw">in</span> <span class="func">range</span>(<span class="num">10</span>):
+    valeur = <span class="func">int</span>(<span class="func">input</span>(<span class="str">f'Donner l\'entier {i + 1} : '</span>))
+    
+    position = <span class="num">0</span>
+    <span class="kw">while</span> position &lt; <span class="func">len</span>(liste_triee) <span class="kw">and</span> liste_triee[position] &lt; valeur:
+        position += <span class="num">1</span>
+        
+    liste_triee.<span class="func">insert</span>(position, valeur)
+
+<span class="func">print</span>(<span class="str">f'La liste finale triée est : {liste_triee}'</span>)
+</pre>
+
+            <h3>Exemple d'exécution :</h3>
+<pre class="execution-block">
+Donner l'entier 1 : 15
+Donner l'entier 2 : 5
+Donner l'entier 3 : 20
+Donner l'entier 4 : 10
+Donner l'entier 5 : 2
+Donner l'entier 6 : 8
+Donner l'entier 7 : 25
+Donner l'entier 8 : 1
+Donner l'entier 9 : 12
+Donner l'entier 10 : 18
+La liste finale triée est : [1, 2, 5, 8, 10, 12, 15, 18, 20, 25]
+</pre>
+        </div>
+
+    </div>
+</body>
+</html>
